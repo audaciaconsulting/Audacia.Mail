@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.8 - 2026-12-29
+- Removed redundant reference to transient package System.Security.Cryptography.Pkcs.
+- Updated Microsoft.Extensions.DependencyInjection to version 10.0.16.
+- Updated Microsoft.Extensions.DependencyInjection.Abstractions to version 10.0.16.
+- Updated Microsoft.Extensions.Http to version 10.0.16.
+- Updated System.Net.Http.Json to version 10.0.16.
+- Updated System.Text.Json to version 10.0.16.
+
 ## 1.4.7 - 2026-11-24
 
 ### Fixed
